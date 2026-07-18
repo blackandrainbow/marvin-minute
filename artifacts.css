@@ -1630,8 +1630,8 @@ section.artifact { margin-bottom: 64px; }
        and sits behind all content, so neighbours tuck over it (dimensional overlap). */
     .mp-decade::before {
       content: ''; position: absolute; z-index: -1;
-      left: -20px; right: -20px; top: -60px; bottom: -60px;
-      background: #fff; border-radius: 20px;
+      left: -34px; right: -34px; top: -60px; bottom: -60px;
+      background: #fff; border-radius: 0;
       box-shadow: 0 22px 50px -26px rgba(20,34,74,0.28);
     }
     .mp-decade-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
